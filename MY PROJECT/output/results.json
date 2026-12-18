@@ -1,0 +1,162 @@
+{
+  "stats": {
+    "total_records": 246091,
+    "total_states": 33,
+    "total_districts": 646,
+    "total_crops": 124,
+    "year_range": "1997 \u2013 2015",
+    "total_area_mha": 2953.79,
+    "total_production_mt": 141176.12,
+    "missing_before": {
+      "State_Name": 0,
+      "District_Name": 0,
+      "Crop_Year": 0,
+      "Season": 0,
+      "Crop": 0,
+      "Area": 0,
+      "Production": 3730
+    },
+    "rows_dropped": 0,
+    "cleaning": {
+      "ws_before": {
+        "Season": 246091,
+        "State_Name": 7283,
+        "Crop": 1985
+      },
+      "ws_after": {
+        "Season": 0,
+        "State_Name": 0,
+        "Crop": 0
+      },
+      "double_space_before": {
+        "Peas  (vegetable)": 11,
+        "Other  Rabi pulses": 3180
+      },
+      "double_space_after": {
+        "Peas (vegetable)": 11,
+        "Other Rabi pulses": 3180
+      },
+      "prod_null_before": 3730,
+      "area_null_before": 0,
+      "prod_null_after": 3730,
+      "area_null_after": 0
+    }
+  },
+  "chart_paths": {
+    "top_crops": "charts/top_crops.png",
+    "top_states": "charts/top_states.png",
+    "yearly_trend": "charts/yearly_trend.png",
+    "season_pie": "charts/season_pie.png",
+    "top_yield": "charts/top_yield.png",
+    "scatter": "charts/scatter.png"
+  },
+  "top_crops": {
+    "Coconut": 129981629216.29,
+    "Sugarcane": 5535681525.92,
+    "Rice": 1605470383.37,
+    "Wheat": 1332825656.8,
+    "Potato": 424826343.86,
+    "Cotton(lint)": 297000015.7,
+    "Maize": 273341803.57,
+    "Jute": 181558177.9,
+    "Banana": 146132679.64,
+    "Soyabean": 141837219.4
+  },
+  "top_states": {
+    "Kerala": 97880045375.7,
+    "Andhra Pradesh": 17324590296.0,
+    "Tamil Nadu": 12076443048.93,
+    "Uttar Pradesh": 3234492662.7,
+    "Assam": 2111751759.0,
+    "West Bengal": 1397904389.7,
+    "Maharashtra": 1263640606.2,
+    "Karnataka": 863429811.68,
+    "Andaman and Nicobar Islands": 718223239.99,
+    "Punjab": 586385001.0
+  },
+  "yearly": {
+    "Crop_Year": [
+      1997,
+      1998,
+      1999,
+      2000,
+      2001,
+      2002,
+      2003,
+      2004,
+      2005,
+      2006,
+      2007,
+      2008,
+      2009,
+      2010,
+      2011,
+      2012,
+      2013,
+      2014,
+      2015
+    ],
+    "Area": [
+      231715046.0,
+      166988082.0,
+      158666106.0,
+      165297477.0,
+      165295604.67,
+      157769017.21,
+      172088098.54,
+      167878424.73,
+      163136376.32,
+      170699101.65,
+      152724165.3,
+      171232070.0,
+      165694709.0,
+      176619202.02,
+      153629160.88,
+      152469799.0,
+      141524909.29,
+      115757541.56,
+      4601298.0
+    ],
+    "Production": [
+      851232906.0,
+      5825320640.4,
+      6434665985.1,
+      7449709127.1,
+      7465540840.27,
+      7696955162.64,
+      7917973504.73,
+      8189461694.86,
+      8043757329.74,
+      8681913123.78,
+      6879442338.58,
+      7717018402.16,
+      7660494024.809999,
+      6307608525.37,
+      14308904087.130001,
+      8171054746.03,
+      12903588632.880001,
+      8664540631.11,
+      6935064.7
+    ]
+  },
+  "season_prod": {
+    "Whole Year": 134424837450.19,
+    "Kharif": 4029970242.7,
+    "Rabi": 2051687553.08,
+    "Winter": 434549828.17,
+    "Summer": 170657925.03,
+    "Autumn": 64413768.22
+  },
+  "top_yield": {
+    "Coconut": 4040.4035677449738,
+    "Sugarcane": 195.00339749260365,
+    "Papaya": 28.659373881906248,
+    "Banana": 27.064755402291798,
+    "Grapes": 19.2298908598976,
+    "Tapioca": 18.773411831919635,
+    "Pineapple": 13.996944130905733,
+    "Potato": 12.867024552196662,
+    "Cabbage": 11.920461526758581,
+    "Onion": 11.855243341752965
+  }
+}
